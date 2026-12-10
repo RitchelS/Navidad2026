@@ -4,3 +4,20 @@
 
 dialog{background:var(--card-bg,#faf5e9);color:var(--card-fg,#17382d)}dialog #close,dialog button{color:var(--card-fg,#17382d)}dialog .eyebrow,.card-kind{color:var(--card-accent,#80662f)}.card-kind{text-align:center;font-size:12px;letter-spacing:2px;margin:18px 0}dialog blockquote{background:#88888820;border-color:var(--card-accent,#a58748)}dialog .download{background:var(--card-accent,#e5ca8b);color:#201b12}dialog.special .card-kind{animation:shine 1.4s ease-in-out 2}@keyframes shine{50%{text-shadow:0 0 18px currentColor;transform:scale(1.04)}}
 #finalGift:not([hidden]){margin-top:24px;padding:24px;text-align:center;border:1px solid #d7b875;border-radius:18px;background:linear-gradient(145deg,#59401d,#183b2d);color:#fff5df} .giftStar{font-size:2.5rem;color:#e7cc92;text-align:center;animation:giftGlow 2s ease-in-out infinite alternate} @keyframes giftGlow{from{opacity:.65;transform:scale(.96)}to{opacity:1;transform:scale(1.04);text-shadow:0 0 18px #e7cc92}} @media(prefers-reduced-motion:reduce){.giftStar{animation:none}} #finalGift[hidden]{display:none}
+
+/* Responsive gift boxes */
+#days{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,2vw,12px);padding-top:12px}
+.day{position:relative;isolation:isolate;min-width:0;width:100%;padding:0;border-radius:5px 5px 10px 10px;border:1px solid #d7b87588;aspect-ratio:1;overflow:visible;background:linear-gradient(90deg,transparent 43%,#d9b96b 43%,#f3dda1 57%,transparent 57%),linear-gradient(145deg,#94434b,#59232d);font-size:clamp(18px,5vw,30px);box-shadow:0 4px 8px #0003;gap:0}
+.day:nth-child(even){background:linear-gradient(90deg,transparent 43%,#d9b96b 43%,#f3dda1 57%,transparent 57%),linear-gradient(145deg,#37735a,#174334)}
+.day .lid{position:absolute;top:0;left:-2%;width:104%;height:20%;border-radius:4px;background:linear-gradient(90deg,#b66a66 43%,#f1d99a 43% 57%,#b66a66 57%);box-shadow:0 2px 3px #0005;z-index:-1}
+.day:nth-child(even) .lid{background:linear-gradient(90deg,#52836a 43%,#f1d99a 43% 57%,#52836a 57%)}
+.day .bow{position:absolute;top:-12%;left:50%;width:8%;height:12%;background:#e5ca8b;border-radius:3px;transform:translateX(-50%)}
+.day .bow:before,.day .bow:after{content:'';position:absolute;width:clamp(10px,3vw,20px);height:clamp(7px,2vw,13px);border:3px solid #e5ca8b;border-radius:65% 65% 15% 65%;right:65%;bottom:0;transform:rotate(18deg)}
+.day .bow:after{right:auto;left:65%;transform:scaleX(-1) rotate(18deg)}
+.day strong{font-weight:400;background:#17382d;border-radius:50%;min-width:1.45em;height:1.45em;display:grid;place-items:center;margin-top:12%;color:#fff5df;line-height:1}
+.day span{font-size:clamp(10px,3vw,15px);color:#fff5df;text-shadow:0 1px 3px #000;background:#17382d;border-radius:10px;padding:0 4px}
+.day.opened{background:linear-gradient(90deg,transparent 43%,#f9e8b5 43% 57%,transparent 57%),linear-gradient(145deg,#f0d99c,#bd944a)}
+.day.opened .lid{background:linear-gradient(90deg,#d5b56d 43%,#fff0c3 43% 57%,#d5b56d 57%)}
+.day.opened span{color:#fff5df}.day.opened strong{color:#fff5df}
+@media(max-width:380px){main{padding-inline:12px}section{padding:14px}.heading h2{font-size:20px}}
+@media(min-width:550px){#days{grid-template-columns:repeat(6,minmax(0,1fr))}}
