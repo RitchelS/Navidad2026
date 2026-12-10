@@ -21,3 +21,18 @@ dialog{background:var(--card-bg,#faf5e9);color:var(--card-fg,#17382d)}dialog #cl
 .day.opened span{color:#fff5df}.day.opened strong{color:#fff5df}
 @media(max-width:380px){main{padding-inline:12px}section{padding:14px}.heading h2{font-size:20px}}
 @media(min-width:550px){#days{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* Tarjetas en pantalla: misma jerarquía visual que la imagen PNG */
+#modal[style] #content{text-align:center;clear:both;overflow-wrap:anywhere}
+#modal[style] #content h2{font-size:clamp(25px,6.5vw,34px);line-height:1.22;margin:14px 0 22px;color:var(--card-fg)}
+#modal[style] #content h3{color:var(--card-accent);font-size:clamp(20px,5vw,24px);margin:24px 0 8px;line-height:1.25}
+#modal[style] #content p{font-family:Georgia,serif;font-size:clamp(17px,4.5vw,20px);line-height:1.55;margin:8px 0 18px}
+#modal[style] #content blockquote{border:0;background:none;padding:0;margin:20px 0 26px;font-size:clamp(19px,5vw,23px);line-height:1.45}
+#modal[style] #content blockquote small{display:block;color:var(--card-accent);font:13px/1.5 system-ui,sans-serif;margin-top:12px}
+#modal[style] #content .eyebrow{display:block;letter-spacing:1.5px}
+#modal[style] #content .download{font-family:system-ui,sans-serif;font-size:15px;line-height:1.4}
+#modal[style] #content #imageStatus{font:13px/1.5 system-ui,sans-serif;color:var(--card-accent)}
+@media(max-width:420px){#modal[style]{padding:20px}}
+
+/* Ilustraciones navideñas */
+.ornaments{display:flex;align-items:center;justify-content:center;gap:12px;clear:both;color:var(--card-accent,#a58748);margin:8px auto 4px}.ornaments svg{width:38px;height:38px;flex:none}.ornaments svg:nth-child(2){width:56px;height:56px}.ornaments svg:first-child,.ornaments svg:last-child{opacity:.8}#modal[style] #content h3{border-top:1px solid color-mix(in srgb,var(--card-accent) 30%,transparent);padding-top:16px}
