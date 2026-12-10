@@ -14,3 +14,4 @@ Versión 3: cuatro paletas de tarjetas y cinco sorpresas en calendarios nuevos. 
 
 ## Regalo final
 Al completar las 24 ventanas se desbloquea una carta personalizada, descargable como PNG y con melodía original opcional generada en el navegador.
+Edición navideña 2026
